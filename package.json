@@ -7,7 +7,7 @@
     "test": "mocha",
     "coverage": "c8 npm test",
     "lint": "eslint ./ --fix",
-    "wdio": "wdio run ./wdio.conf.js"
+    "wdio": "wdio run src/config/wdio.conf.js"
   },
   "keywords": [],
   "author": "Alla Zubko",
