@@ -1,5 +1,6 @@
 const { expect, browser } = require('@wdio/globals');
 const { pages } = require('../po/pages');
+const verifyNewTabTitle = require('../helpers/browser.helper');
 const data = require('../data/homePage.data');
 const TIMEOUTS = require('../constants/timeouts');
 
@@ -30,18 +31,7 @@ describe('HOME page', () => {
   for (const { itemName, expectedTitle } of data.SIDEBAR.NEW_ITEMS) {
     it(`should navigate to ${itemName} `, async () => {
       await pages('home').sideBarMenu.item(itemName).click();
-
-      await browser.waitUntil(
-        async () => (await browser.getWindowHandles()).length === 2,
-        { timeoutMsg: 'Expected a new tab to open after clicking Campus' },
-      );
-
-      const handles = await browser.getWindowHandles();
-      await browser.switchToWindow(handles[1]);
-      await expect(browser).toHaveTitle(expectedTitle);
-
-      await browser.closeWindow();
-      await browser.switchToWindow(handles[0]);
+      await verifyNewTabTitle(expectedTitle, itemName);
     });
   }
 
@@ -51,18 +41,7 @@ describe('HOME page', () => {
   } of data.LEARNING_SECTION_NAVIGATION_ITEMS) {
     it(`should navigate to ${itemName} page`, async () => {
       await pages('home').learnSection.openItem(itemName);
-
-      await browser.waitUntil(
-        async () => (await browser.getWindowHandles()).length === 2,
-        { timeoutMsg: 'Expected a new tab to open after clicking Campus' },
-      );
-
-      const handles = await browser.getWindowHandles();
-      await browser.switchToWindow(handles[1]);
-      await expect(browser).toHaveTitle(expectedTitle);
-
-      await browser.closeWindow();
-      await browser.switchToWindow(handles[0]);
+      await verifyNewTabTitle(expectedTitle, itemName);
     });
   }
 });
