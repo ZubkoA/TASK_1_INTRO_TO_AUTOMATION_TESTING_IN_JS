@@ -1,4 +1,4 @@
-const BasePage = require('./base.page');
+const BasePage = require('./base_page');
 const { LearnSection, HamburgerMenu } = require('../components');
 
 class HomePage extends BasePage {
