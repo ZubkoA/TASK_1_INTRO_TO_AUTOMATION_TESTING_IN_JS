@@ -9,7 +9,7 @@ class BasePage {
   }
 
   async open() {
-    this.context = await browser.url(this.url); // Використовуємо this.url!
+    this.context = await browser.url(this.url);
     await this.waitForLoaderToDisappear();
     return this.context;
   }
