@@ -12,9 +12,9 @@ describe('HOME page', () => {
     await expect(browser).toHaveTitle(data.EXPECTED_TITLE);
   });
 
-  it('should open hamburger menu', async () => {
-    await pages('home').hamburgerMenu.open();
-    const globalMenu = await pages('home').hamburgerMenu.getMenuContainer(
+  it('should open burger menu', async () => {
+    await pages('home').burgerMenu.open();
+    const globalMenu = await pages('home').burgerMenu.getMenuContainer(
       pages('home').context,
     );
     await expect(globalMenu).toBeDisplayed({

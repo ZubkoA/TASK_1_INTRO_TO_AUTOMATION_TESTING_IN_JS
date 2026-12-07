@@ -1,4 +1,4 @@
-const { expect, browser } = require('@wdio/globals');
+const { expect } = require('@wdio/globals');
 async function verifyHoverColor({
   borderBefore,
   bgBefore,

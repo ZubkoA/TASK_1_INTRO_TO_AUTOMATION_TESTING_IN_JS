@@ -1,10 +1,6 @@
 const TIMEOUTS = require('../../../constants/timeouts');
 
 class HeaderCampus {
-  get mainLogo() {
-    return $('div.main-logo');
-  }
-
   item(param) {
     const selectors = {
       programs: '[data-name="Trainings"]',

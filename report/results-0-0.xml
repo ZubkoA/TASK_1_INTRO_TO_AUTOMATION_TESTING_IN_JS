@@ -1,325 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites tests="13" failures="0" errors="0" skipped="0">
-  <testsuite name="CAMPUS page" timestamp="2026-12-04T14:07:56" time="53.616" tests="13" failures="0" errors="0" skipped="0">
+<testsuites tests="1" failures="0" errors="0" skipped="0">
+  <testsuite name="CAMPUS page" timestamp="2026-12-07T11:31:23" time="5.266" tests="1" failures="0" errors="0" skipped="0">
     <properties>
       <property name="specId" value="0"/>
       <property name="suiteName" value="CAMPUS page"/>
       <property name="capabilities" value="chrome.148_0_7778_179.windows"/>
       <property name="file" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/tests/campus_page.spec.js"/>
     </properties>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="mouse move over header items" time="12.506">
+    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should have correct URLs for all Training skills in FOOTER" time="5.263">
       <system-out><![CDATA[
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96/css/border-bottom-color - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.89/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.90/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.91/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.92/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.93/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.94/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.95/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.96/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.97/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.98/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.99/attribute/href - {}
+COMMAND: GET /session/acd26f18344b5bdacd913978d3e55776/element/f.CBA6197E76F0703A80086097E9DD50FF.d.7CFC3206ECDA7DC527B636FBC38F7C3C.e.100/attribute/href - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96/css/background-color - {}
 RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96"}}]}]}
-RESULT: {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.96/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99/css/background-color - {}
 RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99"}}]}]}
-RESULT: {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.99/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100"}}]}]}
-RESULT: {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.100/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101"}}]}]}
-RESULT: {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.101/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102"}}]}]}
-RESULT: {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.102/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103"}}]}]}
-RESULT: {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.1A40F2666E00F199249CE3A5E8AF0A1B.e.103/css/background-color - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill java in FOOTER" time="3.077">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.85F8F96ACAB1B2B4F587A199C308F6B6.e.171"}}]}]}
-RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.85F8F96ACAB1B2B4F587A199C308F6B6.e.171"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.85F8F96ACAB1B2B4F587A199C308F6B6.e.171"}}]}]}
-RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.85F8F96ACAB1B2B4F587A199C308F6B6.e.171"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.85F8F96ACAB1B2B4F587A199C308F6B6.e.171/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill net in FOOTER" time="2.116">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.0F712595A6F9974C7104FE092235AC0F.e.272"}}]}]}
-RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.0F712595A6F9974C7104FE092235AC0F.e.272"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.0F712595A6F9974C7104FE092235AC0F.e.272"}}]}]}
-RESULT: {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.0F712595A6F9974C7104FE092235AC0F.e.272"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.0F712595A6F9974C7104FE092235AC0F.e.272/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill softwearTesting in FOOTER" time="2.705">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.80C1EB4F4ED8E3DC03EF7F7B023FC891.e.360"}}]}]}
-RESULT: {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.80C1EB4F4ED8E3DC03EF7F7B023FC891.e.360"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.80C1EB4F4ED8E3DC03EF7F7B023FC891.e.360"}}]}]}
-RESULT: {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.80C1EB4F4ED8E3DC03EF7F7B023FC891.e.360"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.80C1EB4F4ED8E3DC03EF7F7B023FC891.e.360/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill cloudDevOps in FOOTER" time="3.823">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.77E4A36B1D3093326649CEF78A3BA6A0.e.453"}}]}]}
-RESULT: {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.77E4A36B1D3093326649CEF78A3BA6A0.e.453"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.77E4A36B1D3093326649CEF78A3BA6A0.e.453"}}]}]}
-RESULT: {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.77E4A36B1D3093326649CEF78A3BA6A0.e.453"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.77E4A36B1D3093326649CEF78A3BA6A0.e.453/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill busnissAnalysis in FOOTER" time="2.589">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.F3681562E3E774496B286CDE3029DE8A.e.546"}}]}]}
-RESULT: {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.F3681562E3E774496B286CDE3029DE8A.e.546"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.F3681562E3E774496B286CDE3029DE8A.e.546"}}]}]}
-RESULT: {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.F3681562E3E774496B286CDE3029DE8A.e.546"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.F3681562E3E774496B286CDE3029DE8A.e.546/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill dataScience in FOOTER" time="3.852">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635"}}]}]}
-RESULT: {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635"}}]}]}
-RESULT: {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635/click - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.2A77CF9D10B46044FF55858B44DAB1A8.e.635/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill javaScript in FOOTER" time="3.013">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel13","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.65470F742CA087EEE4A4EC9584404B9C.e.734"}}]}]}
-RESULT: {"actions":[{"id":"wheel13","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.65470F742CA087EEE4A4EC9584404B9C.e.734"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel14","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.65470F742CA087EEE4A4EC9584404B9C.e.734"}}]}]}
-RESULT: {"actions":[{"id":"wheel14","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.65470F742CA087EEE4A4EC9584404B9C.e.734"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.65470F742CA087EEE4A4EC9584404B9C.e.734/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill python in FOOTER" time="4.07">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel15","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.B78B6A04136867F1EBDF18BD75BA19D6.e.839"}}]}]}
-RESULT: {"actions":[{"id":"wheel15","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.B78B6A04136867F1EBDF18BD75BA19D6.e.839"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel16","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.B78B6A04136867F1EBDF18BD75BA19D6.e.839"}}]}]}
-RESULT: {"actions":[{"id":"wheel16","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.B78B6A04136867F1EBDF18BD75BA19D6.e.839"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.B78B6A04136867F1EBDF18BD75BA19D6.e.839/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill automatedTesting in FOOTER" time="9.643">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel17","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.62F2ADB5D05FA171DC5F999657620819.e.938"}}]}]}
-RESULT: {"actions":[{"id":"wheel17","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.62F2ADB5D05FA171DC5F999657620819.e.938"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel18","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.62F2ADB5D05FA171DC5F999657620819.e.938"}}]}]}
-RESULT: {"actions":[{"id":"wheel18","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.62F2ADB5D05FA171DC5F999657620819.e.938"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.62F2ADB5D05FA171DC5F999657620819.e.938/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill aws in FOOTER" time="2.907">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel19","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.FF81024077A13DA35A1047E3887B84C3.e.1049"}}]}]}
-RESULT: {"actions":[{"id":"wheel19","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.FF81024077A13DA35A1047E3887B84C3.e.1049"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel20","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.FF81024077A13DA35A1047E3887B84C3.e.1049"}}]}]}
-RESULT: {"actions":[{"id":"wheel20","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.FF81024077A13DA35A1047E3887B84C3.e.1049"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.FF81024077A13DA35A1047E3887B84C3.e.1049/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill dataAnalyticsEn in FOOTER" time="1.65">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel21","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.9BD8ADC34E3184AD280045DD4075FB95.e.1145"}}]}]}
-RESULT: {"actions":[{"id":"wheel21","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.9BD8ADC34E3184AD280045DD4075FB95.e.1145"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel22","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.9BD8ADC34E3184AD280045DD4075FB95.e.1145"}}]}]}
-RESULT: {"actions":[{"id":"wheel22","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.9BD8ADC34E3184AD280045DD4075FB95.e.1145"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.9BD8ADC34E3184AD280045DD4075FB95.e.1145/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="chrome.148_0_7778_179.windows.CAMPUS_page" name="should navigate to Training skill sap in FOOTER" time="1.653">
-      <system-out><![CDATA[
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel23","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.5066BB3310475DF55B43FE81383F2B9E.e.1239"}}]}]}
-RESULT: {"actions":[{"id":"wheel23","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.5066BB3310475DF55B43FE81383F2B9E.e.1239"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {"actions":[{"id":"wheel24","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.5066BB3310475DF55B43FE81383F2B9E.e.1239"}}]}]}
-RESULT: {"actions":[{"id":"wheel24","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":909,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f.DB4F09D2D7EF3D49B7A40D3359D66786.d.5066BB3310475DF55B43FE81383F2B9E.e.1239"}}]}]}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e/actions - {}
-RESULT: {}
-COMMAND: POST /session/2393e3a2ff5a7b30869bff7b4151004e/element/f.DB4F09D2D7EF3D49B7A40D3359D66786.d.5066BB3310475DF55B43FE81383F2B9E.e.1239/click - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: GET /session/2393e3a2ff5a7b30869bff7b4151004e/title - {}
-RESULT: {}
-COMMAND: DELETE /session/2393e3a2ff5a7b30869bff7b4151004e - {}
+COMMAND: DELETE /session/acd26f18344b5bdacd913978d3e55776 - {}
 RESULT: {}
 ]]></system-out>
     </testcase>

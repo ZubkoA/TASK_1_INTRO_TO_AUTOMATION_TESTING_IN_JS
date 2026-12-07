@@ -1,201 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <testsuites tests="8" failures="0" errors="0" skipped="0">
-  <testsuite name="HOME page" timestamp="2026-12-04T14:08:55" time="22.93" tests="8" failures="0" errors="0" skipped="0">
+  <testsuite name="HOME page" timestamp="2026-12-07T11:31:37" time="19.713" tests="8" failures="0" errors="0" skipped="0">
     <properties>
       <property name="specId" value="0"/>
       <property name="suiteName" value="HOME page"/>
       <property name="capabilities" value="firefox.164_0a1.windows"/>
       <property name="file" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/tests/start_page.spec.js"/>
     </properties>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open epam web" time="4.866">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open epam web" time="3.886">
       <system-out><![CDATA[
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open hamburger menu" time="3.513">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open burger menu" time="2.565">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/url - {"url":"https://learn.epam.com/start"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/url - {"url":"https://learn.epam.com/start"}
 RESULT: {"url":"https://learn.epam.com/start"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/d329961f-d6dc-40b6-aafa-00e0791ecc96/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/8d913799-ef7f-4c9e-a484-56d92cce3711/click - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/d329961f-d6dc-40b6-aafa-00e0791ecc96/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/8d913799-ef7f-4c9e-a484-56d92cce3711/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/3629bf26-75df-4530-8997-e87d2f7996c2/name - {}
-RESULT: {}
-]]></system-out>
-    </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to home" time="1.344">
-      <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/d25028be-f62e-4745-b8a2-be5eb7107e90/click - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/3b0060ff-e5cb-4024-8a11-f7861c1e2dfd/name - {}
 RESULT: {}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to catalog" time="2.297">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to home" time="1.244">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/743d6079-c340-44b6-956f-f7e5e9ee68b1/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/7373d7cf-c61e-46a6-b1ee-55deedc02067/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus" time="3.092">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to catalog" time="1.715">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/d1915dcd-0b08-4d84-a973-00f1ebd94af3/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/67b5e94c-0f16-4598-ad7a-b12f850ece6d/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"bef9ecb8-4c52-4977-8a1e-9d64b9cb08e1"}
-RESULT: {"handle":"bef9ecb8-4c52-4977-8a1e-9d64b9cb08e1"}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
-RESULT: {}
-COMMAND: DELETE /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to itpu page" time="2.605">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus" time="2.425">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/b0482c4c-7328-4c9b-b9ec-e34815ad7ba7/elements - {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/1faa7de0-b540-4b92-952d-fdb8ade006b3/click - {}
+RESULT: {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+RESULT: {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+RESULT: {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"40ebc2b8-9c6f-4811-acad-ebe0ed7f8a74"}
+RESULT: {"handle":"40ebc2b8-9c6f-4811-acad-ebe0ed7f8a74"}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+RESULT: {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+RESULT: {}
+COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+RESULT: {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+]]></system-out>
+    </testcase>
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to itpu page" time="2.942">
+      <system-out><![CDATA[
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fb33745e-50b5-4737-b0c0-3858cb3572db/elements - {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"162e692c-cb12-4aa4-9270-672de82fc75d"}}]}]}
-RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"162e692c-cb12-4aa4-9270-672de82fc75d"}}]}]}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/162e692c-cb12-4aa4-9270-672de82fc75d/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b327169d-a090-4250-89d9-45201feb1fa5"}}]}]}
+RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b327169d-a090-4250-89d9-45201feb1fa5"}}]}]}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/b327169d-a090-4250-89d9-45201feb1fa5/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"086966c0-6105-4dbc-b481-44d98c7dcc8d"}
-RESULT: {"handle":"086966c0-6105-4dbc-b481-44d98c7dcc8d"}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"20abf31d-d766-4782-80d9-3db3912276e5"}
+RESULT: {"handle":"20abf31d-d766-4782-80d9-3db3912276e5"}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
 RESULT: {}
-COMMAND: DELETE /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus page" time="2.121">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus page" time="2.471">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/040c9f8a-3e6d-4646-a244-f6d2bcb89a46/elements - {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/2129a9a4-a5d8-48d0-9be3-6493b212900d/elements - {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a9ec88f2-e963-4144-b4bc-80bfd7661875"}}]}]}
-RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a9ec88f2-e963-4144-b4bc-80bfd7661875"}}]}]}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/a9ec88f2-e963-4144-b4bc-80bfd7661875/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ae2f15b8-3147-437f-9c16-a0be79ebd7e5"}}]}]}
+RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ae2f15b8-3147-437f-9c16-a0be79ebd7e5"}}]}]}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/ae2f15b8-3147-437f-9c16-a0be79ebd7e5/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"9dea2d44-2dca-4ad5-be4b-6bac46803807"}
-RESULT: {"handle":"9dea2d44-2dca-4ad5-be4b-6bac46803807"}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"f5b30d3e-275b-493f-bda2-3cd919e008b0"}
+RESULT: {"handle":"f5b30d3e-275b-493f-bda2-3cd919e008b0"}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: DELETE /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
+COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+RESULT: {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to learnOnRealProjects page" time="3.087">
+    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to learnOnRealProjects page" time="2.456">
       <system-out><![CDATA[
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/412b8f4f-ab39-4ead-b74b-6b00490b5945/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/411d2e1a-15f8-4a19-9cab-4bf4fd9ca008/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cb0b176c-0df7-4714-8080-f7b0a4a59f76"}}]}]}
-RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cb0b176c-0df7-4714-8080-f7b0a4a59f76"}}]}]}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/element/cb0b176c-0df7-4714-8080-f7b0a4a59f76/click - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"15532aff-f15a-48fb-a3d2-7c269a37228d"}}]}]}
+RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"15532aff-f15a-48fb-a3d2-7c269a37228d"}}]}]}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/15532aff-f15a-48fb-a3d2-7c269a37228d/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fd806e41-d0d9-4b97-8be9-1b85f9450e61/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/97cb42a1-10ce-4ad0-8208-fb9a556b9b69/click - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fd806e41-d0d9-4b97-8be9-1b85f9450e61/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/97cb42a1-10ce-4ad0-8208-fb9a556b9b69/click - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"fc8a0c37-b92f-47b1-81d0-62e1ce7c6cb0"}
-RESULT: {"handle":"fc8a0c37-b92f-47b1-81d0-62e1ce7c6cb0"}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"3871eb82-dc62-4c9f-aa20-4676d03c580c"}
+RESULT: {"handle":"3871eb82-dc62-4c9f-aa20-4676d03c580c"}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/title - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
 RESULT: {}
-COMMAND: DELETE /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {}
-COMMAND: GET /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window/handles - {}
+COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
+COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-COMMAND: POST /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c/window - {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
 RESULT: {}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-RESULT: {"handle":"74f01c4e-09e4-4b62-ad2b-666dccac8e49"}
-COMMAND: DELETE /session/c27ff27e-e4c9-48a0-8cc0-666182ad4f3c - {}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068 - {}
 RESULT: {}
 ]]></system-out>
     </testcase>
