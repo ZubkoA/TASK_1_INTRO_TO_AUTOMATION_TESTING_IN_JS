@@ -21,6 +21,7 @@ describe('HOME page', () => {
       wait: TIMEOUTS.HUMBURGER_BTN_MS,
     });
   });
+
   for (const { itemName, expectedTitle } of data.SIDEBAR.SAME_ITEMS) {
     it(`should navigate to ${itemName} `, async () => {
       await pages('home').sideBarMenu.item(itemName).click();
