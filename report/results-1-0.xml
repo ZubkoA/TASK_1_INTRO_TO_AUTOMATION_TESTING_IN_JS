@@ -1,364 +1,477 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites tests="13" failures="0" errors="0" skipped="0">
-  <testsuite name="CAMPUS page" timestamp="2026-12-04T14:08:00" time="43.904" tests="13" failures="0" errors="0" skipped="0">
+<testsuites tests="20" failures="0" errors="0" skipped="1">
+  <testsuite name="Campus page" timestamp="2026-12-08T19:26:14" time="52.74" tests="20" failures="0" errors="0" skipped="1">
     <properties>
       <property name="specId" value="0"/>
-      <property name="suiteName" value="CAMPUS page"/>
+      <property name="featureName" value="Campus page"/>
       <property name="capabilities" value="firefox.164_0a1.windows"/>
-      <property name="file" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/tests/campus_page.spec.js"/>
+      <property name="featureFile" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/features/campusPage/campusPage.feature"/>
     </properties>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="mouse move over header items" time="6.725">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Campus page should have Industry focused free IT courses for beginners EPAM Campus title" time="1.361">
+      <skipped/>
       <system-out><![CDATA[
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/b457d14e-d3ab-442e-bb0a-0bc9181897d0/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/b457d14e-d3ab-442e-bb0a-0bc9181897d0/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b457d14e-d3ab-442e-bb0a-0bc9181897d0"}}]}]}
-RESULT: {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b457d14e-d3ab-442e-bb0a-0bc9181897d0"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/b457d14e-d3ab-442e-bb0a-0bc9181897d0/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/b457d14e-d3ab-442e-bb0a-0bc9181897d0/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/b457d14e-d3ab-442e-bb0a-0bc9181897d0/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3eeb24f2-d7d9-433a-acda-79397a623289/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3eeb24f2-d7d9-433a-acda-79397a623289/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3eeb24f2-d7d9-433a-acda-79397a623289"}}]}]}
-RESULT: {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3eeb24f2-d7d9-433a-acda-79397a623289"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3eeb24f2-d7d9-433a-acda-79397a623289/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3eeb24f2-d7d9-433a-acda-79397a623289/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3eeb24f2-d7d9-433a-acda-79397a623289/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/45ea35be-229e-478c-b1f5-a3fa00c372bd/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/45ea35be-229e-478c-b1f5-a3fa00c372bd/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"45ea35be-229e-478c-b1f5-a3fa00c372bd"}}]}]}
-RESULT: {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"45ea35be-229e-478c-b1f5-a3fa00c372bd"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/45ea35be-229e-478c-b1f5-a3fa00c372bd/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/45ea35be-229e-478c-b1f5-a3fa00c372bd/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/45ea35be-229e-478c-b1f5-a3fa00c372bd/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/656cbce9-b99e-47f9-a584-ea58d7e7336d/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/656cbce9-b99e-47f9-a584-ea58d7e7336d/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"656cbce9-b99e-47f9-a584-ea58d7e7336d"}}]}]}
-RESULT: {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"656cbce9-b99e-47f9-a584-ea58d7e7336d"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/656cbce9-b99e-47f9-a584-ea58d7e7336d/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/656cbce9-b99e-47f9-a584-ea58d7e7336d/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/656cbce9-b99e-47f9-a584-ea58d7e7336d/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/c357f60f-603d-4846-bd69-5b88ce44813e/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/c357f60f-603d-4846-bd69-5b88ce44813e/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"c357f60f-603d-4846-bd69-5b88ce44813e"}}]}]}
-RESULT: {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"c357f60f-603d-4846-bd69-5b88ce44813e"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/c357f60f-603d-4846-bd69-5b88ce44813e/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/c357f60f-603d-4846-bd69-5b88ce44813e/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/c357f60f-603d-4846-bd69-5b88ce44813e/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f96c8539-634b-4ec9-9519-5e4dc53f4e05/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f96c8539-634b-4ec9-9519-5e4dc53f4e05/css/background-color - {}
-RESULT: {}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f96c8539-634b-4ec9-9519-5e4dc53f4e05"}}]}]}
-RESULT: {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f96c8539-634b-4ec9-9519-5e4dc53f4e05"}}]}]}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f96c8539-634b-4ec9-9519-5e4dc53f4e05/css/background-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f96c8539-634b-4ec9-9519-5e4dc53f4e05/css/border-bottom-color - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f96c8539-634b-4ec9-9519-5e4dc53f4e05/css/background-color - {}
-RESULT: {}
+✅ Given I open "Campus" page
+⚠️ Then Page title should "be equal to" "Industry-focused free IT courses for beginners | EPAM Campus"
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill java in FOOTER" time="2.536">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to programs in the header" time="3.139">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"fc9b4696-581f-485b-b42c-f98ea65417ac"}}]}]}
-RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"fc9b4696-581f-485b-b42c-f98ea65417ac"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/fc9b4696-581f-485b-b42c-f98ea65417ac/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "programs" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/3a53f214-7e6b-47bf-a264-e6879e9b2c6e/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/3a53f214-7e6b-47bf-a264-e6879e9b2c6e/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3a53f214-7e6b-47bf-a264-e6879e9b2c6e"}}]}]}
+RESULT: {"actions":[{"id":"pointer1","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3a53f214-7e6b-47bf-a264-e6879e9b2c6e"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/3a53f214-7e6b-47bf-a264-e6879e9b2c6e/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/3a53f214-7e6b-47bf-a264-e6879e9b2c6e/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/3a53f214-7e6b-47bf-a264-e6879e9b2c6e/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "programs" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill net in FOOTER" time="5.332">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to careerJourney in the header" time="3.105">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"051863aa-f8de-47fa-a113-55247430e6a6"}}]}]}
-RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"051863aa-f8de-47fa-a113-55247430e6a6"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/051863aa-f8de-47fa-a113-55247430e6a6/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "careerJourney" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/26f60ea6-36a2-426a-a2ad-bfbea95e4bc6/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/26f60ea6-36a2-426a-a2ad-bfbea95e4bc6/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"26f60ea6-36a2-426a-a2ad-bfbea95e4bc6"}}]}]}
+RESULT: {"actions":[{"id":"pointer2","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"26f60ea6-36a2-426a-a2ad-bfbea95e4bc6"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/26f60ea6-36a2-426a-a2ad-bfbea95e4bc6/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/26f60ea6-36a2-426a-a2ad-bfbea95e4bc6/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/26f60ea6-36a2-426a-a2ad-bfbea95e4bc6/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "careerJourney" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill softwearTesting in FOOTER" time="3.363">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to events in the header" time="1.702">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"466df5f6-015c-4ab4-ab2c-c328ad672664"}}]}]}
-RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"466df5f6-015c-4ab4-ab2c-c328ad672664"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/466df5f6-015c-4ab4-ab2c-c328ad672664/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "events" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6a647b28-f9bd-4a0f-b2a5-c988682320b1/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6a647b28-f9bd-4a0f-b2a5-c988682320b1/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"6a647b28-f9bd-4a0f-b2a5-c988682320b1"}}]}]}
+RESULT: {"actions":[{"id":"pointer3","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"6a647b28-f9bd-4a0f-b2a5-c988682320b1"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6a647b28-f9bd-4a0f-b2a5-c988682320b1/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6a647b28-f9bd-4a0f-b2a5-c988682320b1/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6a647b28-f9bd-4a0f-b2a5-c988682320b1/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "events" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill cloudDevOps in FOOTER" time="2.727">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to skills in the header" time="2.019">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a96f7109-e8c8-4207-bde2-4096fcdd7c6f"}}]}]}
-RESULT: {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a96f7109-e8c8-4207-bde2-4096fcdd7c6f"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/a96f7109-e8c8-4207-bde2-4096fcdd7c6f/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "skills" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/2dee856a-c0c3-4cf1-a1cd-b6b90946c421/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/2dee856a-c0c3-4cf1-a1cd-b6b90946c421/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"2dee856a-c0c3-4cf1-a1cd-b6b90946c421"}}]}]}
+RESULT: {"actions":[{"id":"pointer4","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"2dee856a-c0c3-4cf1-a1cd-b6b90946c421"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/2dee856a-c0c3-4cf1-a1cd-b6b90946c421/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/2dee856a-c0c3-4cf1-a1cd-b6b90946c421/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/2dee856a-c0c3-4cf1-a1cd-b6b90946c421/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "skills" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill busnissAnalysis in FOOTER" time="2.771">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to blog in the header" time="1.351">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"835d904a-5cfc-46b0-b8a8-72d7ee5faee4"}}]}]}
-RESULT: {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"835d904a-5cfc-46b0-b8a8-72d7ee5faee4"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/835d904a-5cfc-46b0-b8a8-72d7ee5faee4/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "blog" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c404d907-b0ef-4d4c-ba65-bd05aee1b362/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c404d907-b0ef-4d4c-ba65-bd05aee1b362/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"c404d907-b0ef-4d4c-ba65-bd05aee1b362"}}]}]}
+RESULT: {"actions":[{"id":"pointer5","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"c404d907-b0ef-4d4c-ba65-bd05aee1b362"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c404d907-b0ef-4d4c-ba65-bd05aee1b362/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c404d907-b0ef-4d4c-ba65-bd05aee1b362/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c404d907-b0ef-4d4c-ba65-bd05aee1b362/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "blog" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill dataScience in FOOTER" time="2.351">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to aboutUs in the header" time="1.906">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"51cbbc8f-a86c-4f43-9aee-d09f9aa5613d"}}]}]}
-RESULT: {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"51cbbc8f-a86c-4f43-9aee-d09f9aa5613d"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/51cbbc8f-a86c-4f43-9aee-d09f9aa5613d/click - {}
+✅ Given I open "Campus" page
+✅ When I move mouse over "aboutUs" item in the header
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/97689614-9548-4ee1-a004-f2283a1318d4/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/97689614-9548-4ee1-a004-f2283a1318d4/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"97689614-9548-4ee1-a004-f2283a1318d4"}}]}]}
+RESULT: {"actions":[{"id":"pointer6","type":"pointer","parameters":{"pointerType":"mouse"},"actions":[{"type":"pointerMove","button":0,"x":0,"y":0,"duration":100,"origin":{"element-6066-11e4-a52e-4f735466cecf":"97689614-9548-4ee1-a004-f2283a1318d4"}}]}]}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/97689614-9548-4ee1-a004-f2283a1318d4/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/97689614-9548-4ee1-a004-f2283a1318d4/css/border-bottom-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/97689614-9548-4ee1-a004-f2283a1318d4/css/background-color - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+✅ Then Background color of "aboutUs" change
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill javaScript in FOOTER" time="2.397">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should have correct URLs for all Training skills in FOOTER" time="1.621">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e0914056-6e53-4dc3-959d-be88b5475a33"}}]}]}
-RESULT: {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e0914056-6e53-4dc3-959d-be88b5475a33"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/e0914056-6e53-4dc3-959d-be88b5475a33/click - {}
+✅ Given I open "Campus" page
+✅ Then All training skills in footer should have expected URLs
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/f4294fc9-6b65-4020-ae29-0b79cec6ab72/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/68e4961b-57d2-43fc-9512-19dc5285a252/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/bfcc4a87-1fca-465b-a3fa-ca00360ce654/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/f01aa0fa-1378-42e9-aea5-bfc51ef544e1/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/c7a3b040-44e0-466b-be60-dc7f9bb371c6/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/bb93c1fb-d7bd-4f9a-b186-df104e38dc87/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/40b8873f-52f6-43cf-9231-101d4a982fe5/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/e9058b45-5431-4bc7-96e4-989b8a304d02/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/ac82d16c-285a-4d22-b65e-1f918e49bcb3/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/38f881b0-427d-4d41-84f8-7f1f2658d950/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/9aa0f89d-a73b-4e83-9969-ce62af3be39c/attribute/href - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/5762a0f9-b875-4535-8e0f-0c0c6820bcb4/attribute/href - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
 RESULT: {}
+RESULT: {}
+RESULT: {}
+RESULT: {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill python in FOOTER" time="2.414">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill java in FOOTER" time="2.913">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"fb24fec9-b826-4e87-a0fa-780610e6b046"}}]}]}
-RESULT: {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"fb24fec9-b826-4e87-a0fa-780610e6b046"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/fb24fec9-b826-4e87-a0fa-780610e6b046/click - {}
+✅ Given I open "Campus" page
+✅ When I click "java" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"53e64910-b72a-4f94-8dcc-2db0c6db0b04"}}]}]}
+RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"53e64910-b72a-4f94-8dcc-2db0c6db0b04"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/53e64910-b72a-4f94-8dcc-2db0c6db0b04/click - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+✅ Then Page title should match expected title for "java" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill automatedTesting in FOOTER" time="2.779">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill net in FOOTER" time="3.153">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"30218d79-2d9f-41ea-8783-4b4f34cff618"}}]}]}
-RESULT: {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"30218d79-2d9f-41ea-8783-4b4f34cff618"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/30218d79-2d9f-41ea-8783-4b4f34cff618/click - {}
+✅ Given I open "Campus" page
+✅ When I click "net" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e39638f1-5464-4dc2-af1a-ca13cda3ee31"}}]}]}
+RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e39638f1-5464-4dc2-af1a-ca13cda3ee31"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/e39638f1-5464-4dc2-af1a-ca13cda3ee31/click - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+✅ Then Page title should match expected title for "net" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill aws in FOOTER" time="2.654">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill softwearTesting in FOOTER" time="2.338">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3a2f8287-7336-4800-8d52-3bc49b651e94"}}]}]}
-RESULT: {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"3a2f8287-7336-4800-8d52-3bc49b651e94"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/3a2f8287-7336-4800-8d52-3bc49b651e94/click - {}
+✅ Given I open "Campus" page
+✅ When I click "softwearTesting" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cd5525ec-dd31-4fac-9d28-0067d380ce90"}}]}]}
+RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cd5525ec-dd31-4fac-9d28-0067d380ce90"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/cd5525ec-dd31-4fac-9d28-0067d380ce90/click - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+✅ Then Page title should match expected title for "softwearTesting" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill dataAnalyticsEn in FOOTER" time="2.897">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill cloudDevOps in FOOTER" time="4.406">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f6357eab-5233-43ee-9fbd-f3e1c847bb87"}}]}]}
-RESULT: {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f6357eab-5233-43ee-9fbd-f3e1c847bb87"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/f6357eab-5233-43ee-9fbd-f3e1c847bb87/click - {}
+✅ Given I open "Campus" page
+✅ When I click "cloudDevOps" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"6f37a8da-4d75-456b-8011-df89dfd0fe9f"}}]}]}
+RESULT: {"actions":[{"id":"wheel4","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"6f37a8da-4d75-456b-8011-df89dfd0fe9f"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/6f37a8da-4d75-456b-8011-df89dfd0fe9f/click - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+✅ Then Page title should match expected title for "cloudDevOps" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
-RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.CAMPUS_page" name="should navigate to Training skill sap in FOOTER" time="4.949">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill busnissAnalysis in FOOTER" time="2.712">
       <system-out><![CDATA[
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/actions - {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"5b5629e0-de4c-4dbe-bb7a-520aae1abc17"}}]}]}
-RESULT: {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"5b5629e0-de4c-4dbe-bb7a-520aae1abc17"}}]}]}
-COMMAND: POST /session/0852da04-617d-471e-b4cf-79ecf6bc0278/element/5b5629e0-de4c-4dbe-bb7a-520aae1abc17/click - {}
+✅ Given I open "Campus" page
+✅ When I click "busnissAnalysis" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a0009d42-da07-4b5b-beaf-da3dbff2cbcd"}}]}]}
+RESULT: {"actions":[{"id":"wheel5","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"a0009d42-da07-4b5b-beaf-da3dbff2cbcd"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/a0009d42-da07-4b5b-beaf-da3dbff2cbcd/click - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+✅ Then Page title should match expected title for "busnissAnalysis" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: GET /session/0852da04-617d-471e-b4cf-79ecf6bc0278/title - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
-COMMAND: DELETE /session/0852da04-617d-471e-b4cf-79ecf6bc0278 - {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
 RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill dataScience in FOOTER" time="3.578">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "dataScience" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ce61fe4e-b083-4bee-924b-0bb405890e16"}}]}]}
+RESULT: {"actions":[{"id":"wheel6","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ce61fe4e-b083-4bee-924b-0bb405890e16"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/ce61fe4e-b083-4bee-924b-0bb405890e16/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "dataScience" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill javaScript in FOOTER" time="2.657">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "javaScript" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"05fb12ca-45c4-4971-95d3-7da394021759"}}]}]}
+RESULT: {"actions":[{"id":"wheel7","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"05fb12ca-45c4-4971-95d3-7da394021759"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/05fb12ca-45c4-4971-95d3-7da394021759/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "javaScript" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill python in FOOTER" time="3.024">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "python" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cb62d785-d92e-48a9-a070-9d66f13b7647"}}]}]}
+RESULT: {"actions":[{"id":"wheel8","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"cb62d785-d92e-48a9-a070-9d66f13b7647"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/cb62d785-d92e-48a9-a070-9d66f13b7647/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "python" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill automatedTesting in FOOTER" time="3.256">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "automatedTesting" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"1a132c05-d09d-41cb-b0a8-9c92578e5abb"}}]}]}
+RESULT: {"actions":[{"id":"wheel9","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"1a132c05-d09d-41cb-b0a8-9c92578e5abb"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/1a132c05-d09d-41cb-b0a8-9c92578e5abb/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "automatedTesting" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill aws in FOOTER" time="2.451">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "aws" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b2f9a259-7249-4f33-958e-c2e5a4be384c"}}]}]}
+RESULT: {"actions":[{"id":"wheel10","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b2f9a259-7249-4f33-958e-c2e5a4be384c"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/b2f9a259-7249-4f33-958e-c2e5a4be384c/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "aws" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill dataAnalyticsEn in FOOTER" time="3.449">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "dataAnalyticsEn" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f12f5663-1dcb-40ce-bfc0-32fdbaeebd09"}}]}]}
+RESULT: {"actions":[{"id":"wheel11","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"f12f5663-1dcb-40ce-bfc0-32fdbaeebd09"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/f12f5663-1dcb-40ce-bfc0-32fdbaeebd09/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "dataAnalyticsEn" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+
+]]></system-out>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Campus page" name="Should navigate to Training skill sap in FOOTER" time="2.446">
+      <system-out><![CDATA[
+✅ Given I open "Campus" page
+✅ When I click "sap" training skill link in footer
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/actions - {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e5bc62b6-cb07-4a2c-839b-d71baf0f36e2"}}]}]}
+RESULT: {"actions":[{"id":"wheel12","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"e5bc62b6-cb07-4a2c-839b-d71baf0f36e2"}}]}]}
+COMMAND: POST /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/element/e5bc62b6-cb07-4a2c-839b-d71baf0f36e2/click - {}
+RESULT: {}
+✅ Then Page title should match expected title for "sap" training skill
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: GET /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac/title - {}
+RESULT: {}
+COMMAND: DELETE /session/8a8e8ae4-2b51-44b3-8edf-b22327e76bac - {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
   </testsuite>

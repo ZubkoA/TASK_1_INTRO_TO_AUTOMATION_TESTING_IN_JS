@@ -2,9 +2,7 @@ class LearnSection {
   get rootEl() {
     return $('[class*="LearnSection_wrapper"]');
   }
-  get title() {
-    return $('class*="LearnSection_titleWrapper"]');
-  }
+
   item(param) {
     const selectors = {
       itpu: './/*[contains(text(), "ITPU")]',

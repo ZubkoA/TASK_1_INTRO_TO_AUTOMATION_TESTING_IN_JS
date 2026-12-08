@@ -1,11 +1,11 @@
 const BasePage = require('./base_page');
-const { LearnSection, HamburgerMenu } = require('../components');
+const { LearnSection, BurgerMenu } = require('../components');
 
 class HomePage extends BasePage {
   constructor() {
     super('/start');
     this.learnSection = new LearnSection();
-    this.hamburgerMenu = new HamburgerMenu();
+    this.burgerMenu = new BurgerMenu();
   }
 }
 

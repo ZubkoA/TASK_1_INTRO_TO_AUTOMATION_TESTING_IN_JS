@@ -1,6 +1,6 @@
 const TIMEOUTS = require('../../../constants/timeouts');
 
-class HamburgerMenu {
+class BurgerMenu {
   get menuBtn() {
     return $('#global_menu_toggle');
   }
@@ -30,4 +30,4 @@ class HamburgerMenu {
     return menuIframe.$('#global-menu');
   }
 }
-module.exports = HamburgerMenu;
+module.exports = BurgerMenu;
