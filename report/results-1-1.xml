@@ -1,180 +1,212 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites tests="8" failures="0" errors="0" skipped="0">
-  <testsuite name="HOME page" timestamp="2026-12-07T11:31:37" time="19.713" tests="8" failures="0" errors="0" skipped="0">
+<testsuites tests="8" failures="1" errors="0" skipped="1">
+  <testsuite name="Home page" timestamp="2026-12-08T19:27:17" time="34.857" tests="8" failures="1" errors="0" skipped="1">
     <properties>
       <property name="specId" value="0"/>
-      <property name="suiteName" value="HOME page"/>
+      <property name="featureName" value="Home page"/>
       <property name="capabilities" value="firefox.164_0a1.windows"/>
-      <property name="file" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/tests/start_page.spec.js"/>
+      <property name="featureFile" value="file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/src/features/homePage/homePage.feature"/>
     </properties>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open epam web" time="3.886">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Home page should have Learn title" time="7.346">
+      <skipped/>
       <system-out><![CDATA[
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
-RESULT: {}
+✅ Given I open "Home" page
+⚠️ Then Page title should "be equal to" "Learn"
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should open burger menu" time="2.565">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="It should be possible to open a burger menu" time="15.538">
+      <failure message="Error: Hamburger menu iframe did not appear in Firefox"/>
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/url - {"url":"https://learn.epam.com/start"}
-RESULT: {"url":"https://learn.epam.com/start"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/8d913799-ef7f-4c9e-a484-56d92cce3711/click - {}
+✅ Given I open "Home" page
+❗ When I click "Global menu" button from the app header menu
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/bed1cefb-6628-4e9b-8422-6148f5edf482/click - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/8d913799-ef7f-4c9e-a484-56d92cce3711/click - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/bed1cefb-6628-4e9b-8422-6148f5edf482/click - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/3b0060ff-e5cb-4024-8a11-f7861c1e2dfd/name - {}
+⚠️ Then Burger menu should be displayed
+
+]]></system-out>
+      <system-err><![CDATA[
+Error: Hamburger menu iframe did not appear in Firefox
+    at file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/node_modules/webdriverio/build/node.js:9328:27
+    at async Browser.wrapCommandFn (file:///D:/epam/Automating_testing_fundamental/Stage_2/task_1/node_modules/@wdio/utils/build/index.js:1428:23)
+    at async BurgerMenu.open (D:\epam\Automating_testing_fundamental\Stage_2\task_1\src\po\components\home_page_element\burger_menu_component.js:11:5)
+    at async World.<anonymous> (D:\epam\Automating_testing_fundamental\Stage_2\task_1\src\step-definitions\actions_steps.js:12:7)
+]]></system-err>
+    </testcase>
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to home in the same tab" time="1.245">
+      <system-out><![CDATA[
+✅ Given I open "Home" page
+✅ When I click "home" item in the sidebar menu
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/aaee9b9b-d6f2-4371-b8ff-2709c63156a5/click - {}
 RESULT: {}
+✅ Then Page title should match expected sidebar title for "home"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to home" time="1.244">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to catalog in the same tab" time="2.014">
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/7373d7cf-c61e-46a6-b1ee-55deedc02067/click - {}
+✅ Given I open "Home" page
+✅ When I click "catalog" item in the sidebar menu
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/83d58a9b-802d-4bd1-8249-7dfab67bcea0/click - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+✅ Then Page title should match expected sidebar title for "catalog"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to catalog" time="1.715">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to campus in a new tab" time="2.247">
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/67b5e94c-0f16-4598-ad7a-b12f850ece6d/click - {}
+✅ Given I open "Home" page
+✅ When I click "campus" item in the sidebar menu
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/04c579db-357a-4d68-b5e7-1a2b8c74d476/click - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+✅ Then New tab title should match expected sidebar title for "campus"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"40e42107-9a36-4327-9060-803074a4af95"}
+RESULT: {"handle":"40e42107-9a36-4327-9060-803074a4af95"}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
+RESULT: {}
+COMMAND: DELETE /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
+RESULT: {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+RESULT: {}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus" time="2.425">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to itpu in the learning section" time="2.298">
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/1faa7de0-b540-4b92-952d-fdb8ade006b3/click - {}
-RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
-RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"40ebc2b8-9c6f-4811-acad-ebe0ed7f8a74"}
-RESULT: {"handle":"40ebc2b8-9c6f-4811-acad-ebe0ed7f8a74"}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
-RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
-RESULT: {}
-COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-]]></system-out>
-    </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to itpu page" time="2.942">
-      <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fb33745e-50b5-4737-b0c0-3858cb3572db/elements - {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
+✅ Given I open "Home" page
+✅ When I click "itpu" item in the learning section in footer
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/888b26a5-1b1c-4bbb-9da9-75654e62f73f/elements - {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"ITPU\")]"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b327169d-a090-4250-89d9-45201feb1fa5"}}]}]}
-RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b327169d-a090-4250-89d9-45201feb1fa5"}}]}]}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/b327169d-a090-4250-89d9-45201feb1fa5/click - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/actions - {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b0450a8b-405c-4e98-a42a-1b4c6c17d672"}}]}]}
+RESULT: {"actions":[{"id":"wheel1","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"b0450a8b-405c-4e98-a42a-1b4c6c17d672"}}]}]}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/b0450a8b-405c-4e98-a42a-1b4c6c17d672/click - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+✅ Then New tab title should match expected title for "itpu"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"20abf31d-d766-4782-80d9-3db3912276e5"}
-RESULT: {"handle":"20abf31d-d766-4782-80d9-3db3912276e5"}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"10abddb0-0223-4c48-be23-ab7ea77658c4"}
+RESULT: {"handle":"10abddb0-0223-4c48-be23-ab7ea77658c4"}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: DELETE /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
 RESULT: {}
-COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to campus page" time="2.471">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to campus in the learning section" time="2">
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/2129a9a4-a5d8-48d0-9be3-6493b212900d/elements - {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
+✅ Given I open "Home" page
+✅ When I click "campus" item in the learning section in footer
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/2047170e-759a-485e-9ebd-418d4bb6dd42/elements - {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"Campus\")]"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ae2f15b8-3147-437f-9c16-a0be79ebd7e5"}}]}]}
-RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"ae2f15b8-3147-437f-9c16-a0be79ebd7e5"}}]}]}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/ae2f15b8-3147-437f-9c16-a0be79ebd7e5/click - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/actions - {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"aa216921-fe61-4bd1-8fbb-a72ff270859c"}}]}]}
+RESULT: {"actions":[{"id":"wheel2","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"aa216921-fe61-4bd1-8fbb-a72ff270859c"}}]}]}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/aa216921-fe61-4bd1-8fbb-a72ff270859c/click - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+✅ Then New tab title should match expected title for "campus"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"f5b30d3e-275b-493f-bda2-3cd919e008b0"}
-RESULT: {"handle":"f5b30d3e-275b-493f-bda2-3cd919e008b0"}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"85576f12-6c85-4748-ad23-c3f2f86446e6"}
+RESULT: {"handle":"85576f12-6c85-4748-ad23-c3f2f86446e6"}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: DELETE /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+
 ]]></system-out>
     </testcase>
-    <testcase classname="firefox.164_0a1.windows.HOME_page" name="should navigate to learnOnRealProjects page" time="2.456">
+    <testcase classname="CucumberJUnitReport-firefox.164_0a1.windows.Home page" name="Should navigate to learnOnRealProjects in the learning section" time="1.949">
       <system-out><![CDATA[
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/411d2e1a-15f8-4a19-9cab-4bf4fd9ca008/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
+✅ Given I open "Home" page
+✅ When I click "learnOnRealProjects" item in the learning section in footer
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/5dd82566-3bbe-459e-a181-70c8ea9bc96c/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
 RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"15532aff-f15a-48fb-a3d2-7c269a37228d"}}]}]}
-RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"15532aff-f15a-48fb-a3d2-7c269a37228d"}}]}]}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/15532aff-f15a-48fb-a3d2-7c269a37228d/click - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/actions - {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"7e71f2b1-2963-4df6-9755-2f7b2414b574"}}]}]}
+RESULT: {"actions":[{"id":"wheel3","type":"wheel","parameters":{},"actions":[{"type":"scroll","x":0,"y":0,"deltaX":0,"deltaY":0,"duration":0,"origin":{"element-6066-11e4-a52e-4f735466cecf":"7e71f2b1-2963-4df6-9755-2f7b2414b574"}}]}]}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/element/7e71f2b1-2963-4df6-9755-2f7b2414b574/click - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fd806e41-d0d9-4b97-8be9-1b85f9450e61/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/97cb42a1-10ce-4ad0-8208-fb9a556b9b69/click - {}
+✅ Then New tab title should match expected title for "learnOnRealProjects"
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/fd806e41-d0d9-4b97-8be9-1b85f9450e61/elements - {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-RESULT: {"using":"xpath","value":".//*[contains(text(), \"Learn on real projects\")]"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/element/97cb42a1-10ce-4ad0-8208-fb9a556b9b69/click - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ff4b5fd9-182c-4819-a811-cc55bf264469"}
+RESULT: {"handle":"ff4b5fd9-182c-4819-a811-cc55bf264469"}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"3871eb82-dc62-4c9f-aa20-4676d03c580c"}
-RESULT: {"handle":"3871eb82-dc62-4c9f-aa20-4676d03c580c"}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/title - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: DELETE /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {}
+COMMAND: GET /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window/handles - {}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+COMMAND: POST /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46/window - {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
 RESULT: {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/title - {}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+RESULT: {"handle":"ddb7e350-6c55-4946-9aef-19372605f0d4"}
+COMMAND: DELETE /session/72b68c3d-95b3-4fb8-b976-4526db4d8f46 - {}
 RESULT: {}
-COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {}
-COMMAND: GET /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window/handles - {}
-RESULT: {}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-COMMAND: POST /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068/window - {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-RESULT: {"handle":"51fd4458-9118-4e89-9677-be44863a1f5a"}
-COMMAND: DELETE /session/43013519-1bdc-43e2-9bbe-97e6f4b9f068 - {}
-RESULT: {}
+
 ]]></system-out>
     </testcase>
   </testsuite>

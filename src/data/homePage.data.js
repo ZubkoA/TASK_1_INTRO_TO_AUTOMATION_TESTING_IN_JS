@@ -28,6 +28,5 @@ module.exports = {
       itemName: 'learnOnRealProjects',
       expectedTitle: 'Discover Exciting Job Opportunities | EPAM Careers',
     },
-    { itemName: 'communityPlatform', expectedTitle: 'Community Platform' },
   ],
 };

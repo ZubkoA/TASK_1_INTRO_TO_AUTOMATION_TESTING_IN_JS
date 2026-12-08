@@ -21,7 +21,7 @@ exports.config = {
   // The path of the spec files will be resolved relative from the directory of
   // of the config file unless it's absolute.
   //
-  specs: ['./src/features/**/*.spec.js'],
+  specs: ['../features/**/*.feature'],
   // Patterns to exclude.
   exclude: [
     // 'path/to/excluded/files'
@@ -51,6 +51,9 @@ exports.config = {
   capabilities: [
     {
       browserName: 'chrome',
+      'goog:chromeOptions': {
+        args: ['--log-level=3'],
+      },
     },
     {
       browserName: 'firefox',
@@ -153,8 +156,9 @@ exports.config = {
   ],
 
   cucumberOpts: {
-    require: ['./src/step-definitions/**/*.js'],
+    require: ['./src/step-definitions/*steps.js'],
     timeout: 60000,
+    // tags: '@1',
   },
 
   // Options to be passed to Mocha.
