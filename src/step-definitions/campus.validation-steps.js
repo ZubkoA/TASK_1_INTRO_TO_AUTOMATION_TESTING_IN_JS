@@ -6,13 +6,6 @@ const { EXPECTED_FOOTER_HREFS } = require('../data/url');
 const { getByName } = require('./utils/compare-item');
 const { pages } = require('../po/pages');
 
-Then(
-  'Page title should {string} {string}',
-  async function (shouldBeParameter, titleText) {
-    const pageTitle = await browser.getTitle();
-    return compareText(pageTitle, titleText, shouldBeParameter);
-  },
-);
 Then('Background color of header item should change', async function () {
   verifyHoverColor(this.styles);
 });
