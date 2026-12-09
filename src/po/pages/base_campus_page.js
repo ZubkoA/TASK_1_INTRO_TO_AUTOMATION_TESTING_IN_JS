@@ -8,6 +8,7 @@ class CampusPage {
     this.headerCampus = new HeaderCampus();
     this.footerCampus = new FooterCampus();
   }
+
   open() {
     return browser.url(`${CAMPUS_URL}${this.url}`);
   }

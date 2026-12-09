@@ -1,4 +1,5 @@
 const { existsSync, mkdirSync } = require('fs');
+
 exports.config = {
   //
   // ====================
@@ -148,7 +149,7 @@ exports.config = {
       'junit',
       {
         outputDir: './report',
-        outputFileFormat: function (options) {
+        outputFileFormat(options) {
           return `results-${options.cid}.xml`;
         },
       },
@@ -220,7 +221,7 @@ exports.config = {
    * @param {Array.<String>} specs        List of spec file paths that are to be run
    * @param {object}         browser      instance of created browser/device session
    */
-  before: async function () {
+  async before() {
     await browser.setWindowSize(1920, 1080);
   },
   /**
@@ -267,7 +268,7 @@ exports.config = {
     // take a screenshot anytime a test fails and throws an error
     if (result.error) {
       console.log(`Screenshot for the failed test ${test.title} is saved`);
-      const filename = test.title + '.png';
+      const filename = `${test.title}.png`;
       const dirPath = './artifacts/screenshots/';
 
       if (!existsSync(dirPath)) {

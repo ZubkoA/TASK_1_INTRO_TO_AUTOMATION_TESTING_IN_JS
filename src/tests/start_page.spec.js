@@ -22,27 +22,25 @@ describe('HOME page', () => {
     });
   });
 
-  for (const { itemName, expectedTitle } of data.SIDEBAR.SAME_ITEMS) {
+  data.SIDEBAR.SAME_ITEMS.forEach(({ itemName, expectedTitle }) => {
     it(`should navigate to ${itemName} `, async () => {
       await pages('home').sideBarMenu.item(itemName).click();
       await expect(browser).toHaveTitle(expectedTitle);
     });
-  }
-
-  for (const { itemName, expectedTitle } of data.SIDEBAR.NEW_ITEMS) {
+  });
+  data.SIDEBAR.NEW_ITEMS.forEach(({ itemName, expectedTitle }) => {
     it(`should navigate to ${itemName} `, async () => {
       await pages('home').sideBarMenu.item(itemName).click();
       await verifyNewTabTitle(expectedTitle, itemName);
     });
-  }
+  });
 
-  for (const {
-    itemName,
-    expectedTitle,
-  } of data.LEARNING_SECTION_NAVIGATION_ITEMS) {
-    it(`should navigate to ${itemName} page`, async () => {
-      await pages('home').learnSection.openItem(itemName);
-      await verifyNewTabTitle(expectedTitle, itemName);
-    });
-  }
+  data.LEARNING_SECTION_NAVIGATION_ITEMS.forEach(
+    ({ itemName, expectedTitle }) => {
+      it(`should navigate to ${itemName} page`, async () => {
+        await pages('home').learnSection.openItem(itemName);
+        await verifyNewTabTitle(expectedTitle, itemName);
+      });
+    },
+  );
 });

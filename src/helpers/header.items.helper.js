@@ -1,4 +1,5 @@
 const { expect } = require('@wdio/globals');
+
 async function verifyHoverColor({
   borderBefore,
   bgBefore,

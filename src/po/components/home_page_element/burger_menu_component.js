@@ -4,19 +4,21 @@ class BurgerMenu {
   get menuBtn() {
     return $('#global_menu_toggle');
   }
+
   get iframeElement() {
     return $('iframe.GlobalMenuFrame');
   }
+
   async open() {
     await browser.waitUntil(
       async () => {
         if (
-          !(await this.iframeElement.isExisting()) &&
-          (await this.menuBtn.isClickable())
+          !(await this.iframeElement.isExisting())
+          && (await this.menuBtn.isClickable())
         ) {
           await this.menuBtn.click();
         }
-        return await this.iframeElement.isExisting();
+        return this.iframeElement.isExisting();
       },
       {
         timeout: TIMEOUTS.HUMBURGER_BTN_MS,
@@ -25,6 +27,7 @@ class BurgerMenu {
       },
     );
   }
+
   async getMenuContainer(pageContext) {
     const menuIframe = await pageContext.frame(this.iframeElement);
     return menuIframe.$('#global-menu');

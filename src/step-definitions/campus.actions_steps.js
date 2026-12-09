@@ -5,8 +5,7 @@ const { getByName } = require('./utils/compare-item');
 When(
   'I move mouse over {string} item in the header',
   async function (itemName) {
-    this.styles =
-      await pages('campus').headerCampus.hoverAndGetStyles(itemName);
+    this.styles = await pages('campus').headerCampus.hoverAndGetStyles(itemName);
   },
 );
 

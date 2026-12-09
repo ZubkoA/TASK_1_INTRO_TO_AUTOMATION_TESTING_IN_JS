@@ -7,7 +7,7 @@ Feature: Campus page
 
   Scenario Outline: Should navigate to "<itemName>" in the header
     When I move mouse over "<itemName>" item in the header
-    Then Background color of "<itemName>" change
+    Then Background color of header item should change
 
     Examples:
 

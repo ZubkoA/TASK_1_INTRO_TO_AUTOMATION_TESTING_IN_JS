@@ -13,7 +13,7 @@ Then(
     return compareText(pageTitle, titleText, shouldBeParameter);
   },
 );
-Then('Background color of {string} change', async function (itemName) {
+Then('Background color of header item should change', async function () {
   verifyHoverColor(this.styles);
 });
 
